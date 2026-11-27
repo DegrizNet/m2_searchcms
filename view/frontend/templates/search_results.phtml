@@ -33,8 +33,9 @@ $renderHit = static function ($hit, string $extraClass) use ($escaper, $showSnip
     }
     $html .= '</div>';
     if ($showSnippet && $hit->getSnippetHtml() !== '') {
-        // Snippet is escaped text with <mark> elements only (Model\Search\Snippet).
-        $html .= '<p class="mgl-cms__snippet">' . $escaper->escapeHtml($hit->getSnippetHtml(), ['mark']) . '</p>';
+        // Snippet is escaped text with <mark> elements only (Model\Search\Snippet), so it is printed as is: the
+        // escaper with allowed tags parses it with libxml, which rejects <mark> ("Tag mark invalid").
+        $html .= '<p class="mgl-cms__snippet">' . $hit->getSnippetHtml() . '</p>';
     }
 
     return $html . '</li>';

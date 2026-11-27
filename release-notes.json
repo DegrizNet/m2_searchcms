@@ -3,6 +3,16 @@
     "package": "degriznet/m2_searchcms",
     "releases": [
         {
+            "version": "2.0.2",
+            "date": "2026-11-27",
+            "sl": [
+                "Zadetki med stranmi in objavami brez napake pri izrisu izseka besedila z označeno iskano besedo."
+            ],
+            "en": [
+                "Page and blog results show the text excerpt with the highlighted search word without an error."
+            ]
+        },
+        {
             "version": "2.0.1",
             "date": "2026-10-15",
             "sl": [],

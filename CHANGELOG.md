@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.2 - 2026-11-27
+
+- Fix: the "Pages matching your search" block threw "Tag mark invalid" (logged as critical, excerpt lost) with the excerpt text under a result. The templates passed the excerpt, which is already escaped text with <mark> elements built by the module, through the escaper with allowed tags; its HTML parser (libxml in current PHP) does not know <mark>. The excerpt is now printed as built (Luma and Hyva templates).
+
 ## 2.0.1 - 2026-10-15
 
 - Release notes for the module page.
